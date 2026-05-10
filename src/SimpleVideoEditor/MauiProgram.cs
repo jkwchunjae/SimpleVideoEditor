@@ -27,6 +27,8 @@ public static class MauiProgram
 		builder.Services.AddSingleton<FfmpegExportPlanner>();
 		builder.Services.AddSingleton<IVideoExportService, FfmpegVideoExportService>();
 		builder.Services.AddSingleton<IFileSaver>(FileSaver.Default);
+		builder.Services.AddSingleton<EditorViewModel>();
+		builder.Services.AddSingleton<MainPage>();
 
 #if ANDROID
 		builder.Services.AddSingleton<IFfmpegExecutor, AndroidFfmpegExecutor>();

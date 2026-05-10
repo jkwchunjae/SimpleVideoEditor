@@ -4,6 +4,8 @@ public sealed record ClipSegment(VideoSource Source, TimeSpan Start, TimeSpan En
 {
     public TimeSpan Duration => End - Start;
 
+    public string DisplayRange => $"{FormatTime(Start)} - {FormatTime(End)} ({FormatTime(Duration)})";
+
     public static ClipSegment Create(VideoSource source, TimeSpan start, TimeSpan end, int order)
     {
         ArgumentNullException.ThrowIfNull(source);
@@ -29,5 +31,10 @@ public sealed record ClipSegment(VideoSource Source, TimeSpan Start, TimeSpan En
         }
 
         return new ClipSegment(source, start, end, order);
+    }
+
+    private static string FormatTime(TimeSpan time)
+    {
+        return time.ToString(time.TotalHours >= 1 ? @"hh\:mm\:ss" : @"mm\:ss");
     }
 }

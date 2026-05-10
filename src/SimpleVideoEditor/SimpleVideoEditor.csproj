@@ -57,9 +57,18 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
-		<PackageReference Include="Microsoft.Maui.Essentials" Version="$(MauiVersion)" />
+		<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.60" />
+		<PackageReference Include="Microsoft.Maui.Essentials" Version="10.0.60" />
+		<PackageReference Include="CommunityToolkit.Maui" Version="14.1.1" />
+		<PackageReference Include="CommunityToolkit.Maui.MediaElement" Version="9.0.0" />
+		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0" />
+		<PackageReference Include="Drastic.FFMpegKit.Full.Android" Version="5.1.1" Condition="'$(TargetFramework)' == 'net10.0-android'" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\SimpleVideoEditor.Core\SimpleVideoEditor.Core.csproj" />
+		<ProjectReference Include="..\SimpleVideoEditor.Video\SimpleVideoEditor.Video.csproj" />
 	</ItemGroup>
 
 </Project>

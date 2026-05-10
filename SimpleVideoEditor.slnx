@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SimpleVideoEditor.Core/SimpleVideoEditor.Core.csproj" />
+    <Project Path="src/SimpleVideoEditor.Tests/SimpleVideoEditor.Tests.csproj" />
+    <Project Path="src/SimpleVideoEditor.Video/SimpleVideoEditor.Video.csproj" />
+    <Project Path="src/SimpleVideoEditor/SimpleVideoEditor.csproj" />
+  </Folder>
+</Solution>

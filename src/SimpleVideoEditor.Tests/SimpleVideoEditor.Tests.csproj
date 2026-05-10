@@ -18,4 +18,9 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\SimpleVideoEditor.Core\SimpleVideoEditor.Core.csproj" />
+    <ProjectReference Include="..\SimpleVideoEditor.Video\SimpleVideoEditor.Video.csproj" />
+  </ItemGroup>
+
 </Project>
